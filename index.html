@@ -7,8 +7,8 @@
   <meta name="description" content="Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation. Project demo, real-world robot comparisons, and simulation benchmarks.">
   <title>Flow2Act | Learning to Act through Geometrically Grounded Motion Anticipation</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
-  <script src="assets/js/main.js?v=2" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
+  <script src="assets/js/main.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#demo">Skip to demo</a>
@@ -289,6 +289,42 @@
       <article class="content-panel experiment-panel" id="libero-plus" aria-labelledby="libero-plus-heading">
         <h3 id="libero-plus-heading">LIBERO-Plus</h3>
         <p>Zero-shot evaluation under seven perturbations. Total is the overall benchmark score.</p>
+        <figure class="benchmark-chart" id="libero-plus-chart" aria-labelledby="libero-plus-chart-caption">
+          <figcaption id="libero-plus-chart-caption">Total success rate (%)</figcaption>
+          <div class="benchmark-scale" aria-hidden="true">
+            <span>0</span><span>25</span><span>50</span><span>75</span><span>100</span>
+          </div>
+          <div class="benchmark-group" role="group" aria-label="GR00T comparison: baseline 68.31%, Flow2Act 80.39%, a gain of 12.08 percentage points.">
+            <div class="benchmark-group-heading"><h4>GR00T</h4><span>+12.08 pp</span></div>
+            <div class="benchmark-row" aria-hidden="true">
+              <span class="benchmark-label">GR00T-N1.7</span>
+              <div class="benchmark-plot">
+                <div class="benchmark-bar" data-value="68.31" style="--bar-value: 68.31%"><span class="benchmark-score">68.31%</span></div>
+              </div>
+            </div>
+            <div class="benchmark-row benchmark-row--ours" aria-hidden="true">
+              <span class="benchmark-label">Flow2Act-GR00T</span>
+              <div class="benchmark-plot">
+                <div class="benchmark-bar" data-value="80.39" style="--bar-value: 80.39%"><span class="benchmark-score">80.39%</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="benchmark-group" role="group" aria-label="Xiaomi comparison: baseline 74.50%, Flow2Act 87.9%, a gain of 13.4 percentage points.">
+            <div class="benchmark-group-heading"><h4>Xiaomi</h4><span>+13.4 pp</span></div>
+            <div class="benchmark-row" aria-hidden="true">
+              <span class="benchmark-label">Xiaomi-Robotics-0</span>
+              <div class="benchmark-plot">
+                <div class="benchmark-bar" data-value="74.50" style="--bar-value: 74.50%"><span class="benchmark-score">74.50%</span></div>
+              </div>
+            </div>
+            <div class="benchmark-row benchmark-row--ours" aria-hidden="true">
+              <span class="benchmark-label">Flow2Act-Xiaomi</span>
+              <div class="benchmark-plot">
+                <div class="benchmark-bar" data-value="87.9" style="--bar-value: 87.9%"><span class="benchmark-score">87.9%</span></div>
+              </div>
+            </div>
+          </div>
+        </figure>
         <div class="experiment-table-scroll" tabindex="0" role="region" aria-label="LIBERO-Plus results table">
           <table class="experiment-table">
             <caption>LIBERO-Plus success rate (%) · Appendix, Table 13</caption>
