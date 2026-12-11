@@ -45,3 +45,15 @@ ffmpeg -y -i '/Users/ricardo/Documents/AI/CVPR2027-FlowForcing/可视化图/Flow
 将此目录内容上传到自己的 `Flow2Act.github.io` 仓库，进入 **Settings → Pages → Deploy from a branch**，选择实际使用的分支与 `/(root)`。页面使用相对资源路径，支持 GitHub Pages 项目子路径。没有自动创建远端仓库或发布。
 
 这是项目仓库名时，默认访问路径通常为 `https://<GitHub用户名>.github.io/Flow2Act.github.io/`，不自动获得 `https://Flow2Act.github.io/` 独立域名。
+
+
+## Citation
+
+```bibtex
+@article{guo2026flow2act,
+  title={Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation},
+  author={Guo, Lijun and Zhao, Haoyu and Guo, Xianda and Wu, Chengwei and Zeng, Yetong and Zhang, Chenglong and Zhou, Qian and Li, Zhongyu and Zou, Hua},
+  journal={arXiv preprint arXiv:2611.39834},
+  year={2026}
+}
+```
