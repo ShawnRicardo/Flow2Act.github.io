@@ -1,0 +1,13 @@
+
+.citation-box {
+  margin: 0;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: #f6f8fa;
+  border: 1px solid #e5e7eb;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  color: #1f2937;
+}
